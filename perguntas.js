@@ -61,21 +61,21 @@ criaCartao(
 )
 
 
-,criaCartao(
+criaCartao(
   'meio ambiente',
     ' O que são recursos naturais?',
  'São elementos da natureza usados pelo ser humano, como água, madeira, petróleo e minerais.'
 
 )
 
-,criaCartao(
+criaCartao(
   'meio ambiente',
      'É possível produzir e preservar ao mesmo tempo?',
  'Sim. Com planejamento e tecnologias sustentáveis, é possível produzir sem destruir a natureza.'
 
 )
 
-,criaCartao(
+criaCartao(
   'meio ambiente',
    'O que cada pessoa pode fazer para ajudar nesse equilíbrio?',
  'Economizar água e energia, reciclar, evitar desperdício e consumir com consciência.'
